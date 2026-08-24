@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Home</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366f1'%3E%3Crect width='18' height='18' x='3' y='3' rx='5'/%3E%3C/svg%3E">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex flex-col items-center justify-between min-h-screen px-4 py-12 sm:py-16 relative">
+
+  <!-- Wallpaper Ambient Glow -->
+  <div class="wallpaper-glow">
+    <div class="glow-orb-1"></div>
+    <div class="glow-orb-2"></div>
+    <div class="glow-orb-3"></div>
+  </div>
+
+  <!-- Top: Lockscreen / Homescreen Clock Widget -->
+  <header class="relative z-10 text-center flex flex-col items-center select-none pt-4 sm:pt-8">
+    <div id="clock-time" class="text-6xl sm:text-7xl md:text-8xl font-light tracking-tight text-white/95 font-heading">
+      --:--
+    </div>
+    <div id="clock-date" class="text-sm sm:text-base md:text-lg font-medium text-white/70 mt-1 tracking-wide">
+      Loading...
+    </div>
+  </header>
+
+  <!-- Center: Mobile Springboard App Icon Grid -->
+  <main class="relative z-10 w-full max-w-2xl mx-auto my-auto py-8">
+    <div 
+      id="apps-grid" 
+      class="grid grid-cols-2 sm:grid-cols-4 gap-8 sm:gap-10 md:gap-12 place-items-center justify-center px-4"
+    >
+      <!-- 4 Apps rendered by app.js -->
+    </div>
+  </main>
+
+  <!-- Bottom: Subtle Indicator -->
+  <footer class="relative z-10 text-center text-xs text-white/40 font-medium pb-2 select-none">
+    <div class="w-32 h-1 bg-white/20 rounded-full mx-auto mb-3"></div>
+    <span>Home</span>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
