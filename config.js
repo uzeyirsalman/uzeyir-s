@@ -52,7 +52,7 @@ const APPS = [
   {
     id: "envers-game",
     name: "Enver's Game",
-    url: "https://usleenversgame.web.app",
+    url: "https://enversgame.web.app",
     icon: "sparkles",
     gradient: "from-cyan-400 via-sky-500 to-blue-600",
     shadow: "rgba(14, 165, 233, 0.4)",
