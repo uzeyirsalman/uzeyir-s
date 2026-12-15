@@ -39,5 +39,23 @@ const APPS = [
     gradient: "from-blue-500 via-indigo-600 to-purple-600",
     shadow: "rgba(99, 102, 241, 0.4)",
     target: "_blank"
+  },
+  {
+    id: "untitled-game",
+    name: "Untitled Game",
+    url: "https://usleuntitledgame.web.app",
+    icon: "gamepad-2",
+    gradient: "from-violet-500 via-purple-600 to-fuchsia-600",
+    shadow: "rgba(139, 92, 246, 0.4)",
+    target: "_blank"
+  },
+  {
+    id: "envers-game",
+    name: "Enver's Game",
+    url: "https://usleenversgame.web.app",
+    icon: "sparkles",
+    gradient: "from-cyan-400 via-sky-500 to-blue-600",
+    shadow: "rgba(14, 165, 233, 0.4)",
+    target: "_blank"
   }
 ];

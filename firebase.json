@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "uzeyir-s",
     "public": ".",
     "ignore": [
       "firebase.json",
