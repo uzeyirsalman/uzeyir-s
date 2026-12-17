@@ -23,7 +23,10 @@ function renderApps() {
         class="app-icon bg-gradient-to-br ${app.gradient}"
         style="box-shadow: 0 10px 25px -4px ${app.shadow};"
       >
-        <i data-lucide="${escapeHtml(app.icon)}" class="w-10 h-10 sm:w-12 sm:h-12 drop-shadow-md"></i>
+        ${app.image
+          ? `<img src="${escapeHtml(app.image)}" alt="${escapeHtml(app.name)}" class="w-full h-full object-cover" />`
+          : `<i data-lucide="${escapeHtml(app.icon)}" class="w-10 h-10 sm:w-12 sm:h-12 drop-shadow-md"></i>`
+        }
       </div>
       <span class="app-label">${escapeHtml(app.name)}</span>
     </a>

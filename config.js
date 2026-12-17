@@ -41,12 +41,13 @@ const APPS = [
     target: "_blank"
   },
   {
-    id: "untitled-game",
-    name: "Untitled Game",
+    id: "crystal-road",
+    name: "Crystal Road",
     url: "https://usleuntitledgame.web.app",
-    icon: "gamepad-2",
-    gradient: "from-violet-500 via-purple-600 to-fuchsia-600",
-    shadow: "rgba(139, 92, 246, 0.4)",
+    icon: "flame",
+    image: "crystal-road-icon.png",
+    gradient: "from-sky-400 via-blue-600 to-indigo-700",
+    shadow: "rgba(56, 189, 248, 0.48)",
     target: "_blank"
   },
   {
